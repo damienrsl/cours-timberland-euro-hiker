@@ -3,3 +3,4 @@ outils/
 src/
 .DS_Store
 *.bak-*
+*.avant-noir-blanc
