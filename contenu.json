@@ -1,0 +1,491 @@
+{
+ "titre": "Timberland Euro Hiker : la rando qui n'est pas la jaune",
+ "meta": "Cours court · Chaussures · 20 min",
+ "chapo": "L'histoire de l'Euro Hiker (1988), ce que son poids change face à la 6-Inch jaune, les alternatives de randonnée de ville, et les prix France relevés le 7 décembre 2026.",
+ "img": "img/",
+ "photo_une": {
+  "src": "hiker-detail.jpg",
+  "cap": "L'Euro Hiker : crochets en D, col kaki, pare-pierres noir, semelle crantée. Visuel : Timberland"
+ },
+ "credits_titre": "Sources, liens et détail des relevés : <a href='https://github.com/damienrsl/cours-timberland-euro-hiker/blob/main/recherche.md'>recherche.md</a>. Prix lus le 07/12/2026 ; une étoile signale un revendeur ; « indirect » = lu dans un moteur de recherche, page non ouverte (timberland.fr bloque les robots). Tous les cours : <a href='https://damienrsl.github.io/cours-vetement/'>le hub</a>. Photos :",
+ "credits": [
+  "Visuel officiel Timberland (Euro Hiker), recadré",
+  "Timberland 6 inch boots, Dough4872, domaine public",
+  "Braune Wanderstiefel, Rosa-Maria Rinkl, CC BY-SA 4.0",
+  "Boots of a man, W.carter, CC0",
+  "Hiking Boots, ajay_suresh, CC BY 2.0"
+ ],
+ "chapitres": [
+  {
+   "titre": "Essentiel",
+   "accroche": "L'Euro Hiker est une botte de rando en cuir, légère, quand la 6-Inch jaune est une botte de travail lourde : 307 g d'écart par botte.",
+   "chiffre": {
+    "v": "558 g",
+    "t": "une Euro Hiker, contre 865 g pour la 6-Inch jaune, selon Timberland Japon. La pointure n'est pas précisée."
+   },
+   "paras": [
+    "L'Euro Hiker date de 1988. Timberland la crée comme une botte de randonnée en cuir légère, pour des sorties d'une journée, avec une semelle intermédiaire en EVA, une mousse légère. Le nom vient de l'Europe, son marché de départ. Elle a pourtant trouvé un bien plus large public aux États-Unis, avec le hip-hop des années 1990.",
+    "Une botte pèse environ 558 g, contre 865 g pour la 6-Inch : environ 35 % de moins. Ce que cette légèreté achète, c'est une botte qui marche comme une chaussure de rando. Ce qu'elle coûte : elle n'est pas totalement imperméable, alors que la 6-Inch l'est.",
+    "Côté prix, l'Euro Hiker se trouve autour de 136 à 170 € en France, contre 230 € pour la 6-Inch. Les alternatives de randonnée de ville vont de 135 à 540 €."
+   ],
+   "tableau": {
+    "cols": [
+     "",
+     "Euro Hiker",
+     "6-Inch jaune"
+    ],
+    "rows": [
+     [
+      "Année",
+      "1988",
+      "1973"
+     ],
+     [
+      "Poids d'une botte",
+      "558 g",
+      "865 g"
+     ],
+     [
+      "Étanchéité",
+      "Repousse la pluie légère",
+      "Étanche, coutures scellées"
+     ],
+     [
+      "Prix France",
+      "136 à 170 €*",
+      "230 €"
+     ]
+    ]
+   },
+   "citation": "Légère et en cuir, mais pas étanche : l'inverse de la jaune.",
+   "photo": {
+    "src": "hiker-detail.jpg",
+    "cap": "Logo vert sur l'empeigne, crochets en D, col kaki, pare-pierres noir. Visuel : Timberland"
+   },
+   "quiz": [
+    {
+     "q": "Combien de grammes d'écart entre la 6-Inch jaune (865 g) et l'Euro Hiker (558 g) ?",
+     "options": [
+      "307 g",
+      "150 g",
+      "450 g"
+     ],
+     "bonne": 0,
+     "ok": "865 moins 558 : 307 g, soit environ 35 % de moins.",
+     "ko": "Non : 865 moins 558 font 307 g, soit environ 35 % de moins que la jaune."
+    }
+   ]
+  },
+  {
+   "titre": "Histoire",
+   "accroche": "Faite pour l'Europe en 1988, adoptée par le hip-hop américain, relancée au Japon.",
+   "chiffre": {
+    "v": "1988",
+    "t": "l'année où Timberland crée l'Euro Hiker, d'après sa propre chronologie."
+   },
+   "paras": [
+    "En 1988, Timberland crée une botte de randonnée en cuir légère pour un public qui fait surtout des randonnées d'une journée plutôt que des treks de plusieurs semaines. Elle associe la silhouette classique d'une botte de rando à une semelle intermédiaire en EVA. La marque dit qu'elle a aidé à installer la randonnée à la journée comme catégorie de chaussure.",
+    "Elle s'inspire des chaussures de rando européennes de l'époque, avec une semelle légère qui donne une sensation de sneaker, d'après Hypebeast Japon. Elle trouve ensuite un public bien plus large aux États-Unis, porté par le hip-hop des années 1990. Gang Starr, groupe emblématique du hip-hop new-yorkais, porte la botte sur la pochette d'un album. Aucune source lue ne dit qu'elle a été adoptée à New York comme tel : le lien passe par ce groupe.",
+    "Au Japon, elle sort une première fois au début des années 2000, sans durer. Puis elle revient : en 2023 selon ZOZO, fin octobre 2022 selon Hypebeast Japon et Fashionsnap. Le prix affiché à ce moment, 20 900 yens. Des collaborations suivent, avec nonnative et White Mountaineering."
+   ],
+   "tableau": {
+    "cols": [
+     "Date",
+     "Ce qui se passe"
+    ],
+    "rows": [
+     [
+      "1988",
+      "Création, pour l'Europe"
+     ],
+     [
+      "Années 1990",
+      "Adoptée par le hip-hop américain"
+     ],
+     [
+      "Années 2000",
+      "Courte vie au Japon"
+     ],
+     [
+      "2022 ou 2023",
+      "Réédition au Japon"
+     ]
+    ]
+   },
+   "citation": "La date de la réédition japonaise dépend de la source : 2022 ou 2023.",
+   "photo": {
+    "src": "rando-lowa.jpg",
+    "cap": "Une botte de rando classique, crochets en D et semelle épaisse : le genre de chaussure dont l'Euro Hiker s'inspire. Photo : Rosa-Maria Rinkl, CC BY-SA 4.0"
+   },
+   "quiz": [
+    {
+     "q": "Pour quel marché l'Euro Hiker a-t-elle été pensée ?",
+     "options": [
+      "Les États-Unis",
+      "L'Europe",
+      "Le Japon"
+     ],
+     "bonne": 1,
+     "ok": "L'Europe : d'où son nom. Elle n'a trouvé son grand public qu'aux États-Unis.",
+     "ko": "Non : c'est l'Europe, d'où son nom. Les États-Unis l'ont adoptée ensuite."
+    }
+   ]
+  },
+  {
+   "titre": "La paire",
+   "accroche": "Cuir huilé, crochets en D, semelle crantée : une botte de rando, pas une botte de chantier.",
+   "chiffre": {
+    "v": "35 %",
+    "t": "plus légère que la 6-Inch jaune : 558 g contre 865 g."
+   },
+   "paras": [
+    "Dessus : du cuir huilé, qui repousse la pluie légère sans être totalement imperméable. Timberland utilise principalement du cuir certifié Leather Working Group, une norme de traçabilité. Couleur de base marron, avec un col kaki et un logo vert sur le côté.",
+    "Dessous : une semelle de caoutchouc à crans profonds, une semelle intermédiaire et une semelle intérieure en EVA, et un cambrion en acier, une lame qui soutient la voûte du pied. Sur le côté, un pare-pierres noir texturé.",
+    "Laçage : des crochets en D plutôt que des œillets, pour lacer plus vite. C'est ce qui la rapproche d'une botte de rando classique.",
+    "Ce qu'on ne sait pas : le pays de fabrication, le montage de la semelle et le conseil de taille ne sont pas donnés par les sources lues. À lire sur l'étiquette."
+   ],
+   "tableau": {
+    "cols": [
+     "Pièce",
+     "Ce qui est annoncé"
+    ],
+    "rows": [
+     [
+      "Dessus",
+      "Cuir huilé, certifié LWG"
+     ],
+     [
+      "Semelle extérieure",
+      "Caoutchouc, crans profonds"
+     ],
+     [
+      "Semelle intermédiaire",
+      "EVA"
+     ],
+     [
+      "Soutien",
+      "Cambrion en acier"
+     ],
+     [
+      "Laçage",
+      "Crochets en D"
+     ],
+     [
+      "Fabrication",
+      "Non lue"
+     ]
+    ]
+   },
+   "citation": "Cuir, EVA, acier : légère sans être fragile.",
+   "quiz": [
+    {
+     "q": "À quoi sert le cambrion en acier ?",
+     "options": [
+      "À soutenir la voûte du pied",
+      "À rendre la botte étanche",
+      "À alourdir la botte"
+     ],
+     "bonne": 0,
+     "ok": "C'est une lame qui soutient la voûte du pied.",
+     "ko": "Non : le cambrion soutient la voûte du pied. L'étanchéité vient du cuir et des coutures."
+    }
+   ]
+  },
+  {
+   "titre": "6-Inch",
+   "accroche": "Ce que la différence avec la jaune achète : 307 g de moins, et ce qu'elle coûte en étanchéité.",
+   "chiffre": {
+    "v": "307 g",
+    "t": "de moins par botte que la 6-Inch jaune."
+   },
+   "paras": [
+    "La 6-Inch est sortie en 1973. Son nubuck est imperméable, ses coutures sont scellées, et sa semelle est injectée : moulée directement sous la tige, sans couture. La version isolée embarque 400 g de PrimaLoft et un col rembourré. La fiche conseille de prendre une demi-pointure en dessous, car elle chausse grand.",
+    "L'Euro Hiker fait l'inverse : cuir huilé, semelle EVA légère, 558 g. Elle est décrite comme légère, avec une sensation de sneaker, mais elle n'est pas annoncée étanche. Le prix suit : environ 136 à 170 € contre 230 €.",
+    "D'après les fiches, la jaune vise le froid et l'eau, l'Euro Hiker la marche d'une journée."
+   ],
+   "tableau": {
+    "cols": [
+     "",
+     "Ce que tu gagnes"
+    ],
+    "rows": [
+     [
+      "Euro Hiker",
+      "Légèreté, souplesse, prix"
+     ],
+     [
+      "6-Inch",
+      "Étanchéité, chaleur, robustesse"
+     ]
+    ]
+   },
+   "citation": "La jaune protège, l'Euro Hiker marche.",
+   "photo": {
+    "src": "yellow-boot.jpg",
+    "cap": "La 6-Inch jaune, avec son col rembourré et sa semelle crantée. Photo : Dough4872, domaine public"
+   },
+   "quiz": [
+    {
+     "q": "Laquelle est étanche, coutures scellées ?",
+     "options": [
+      "La 6-Inch jaune",
+      "L'Euro Hiker",
+      "Les deux"
+     ],
+     "bonne": 0,
+     "ok": "La 6-Inch. L'Euro Hiker repousse seulement la pluie légère.",
+     "ko": "Non : seule la 6-Inch est étanche. Le cuir huilé de l'Euro Hiker repousse la pluie légère."
+    }
+   ]
+  },
+  {
+   "titre": "Rivales",
+   "accroche": "Merrell et Salomon coûtent à peu près comme l'Euro Hiker ; Danner et Paraboot, deux à quatre fois plus.",
+   "chiffre": {
+    "v": "135 €",
+    "t": "le Salomon X Ultra 4 Mid GTX en solde chez un revendeur ; 180 € conseillé."
+   },
+   "paras": [
+    "Merrell Moab 3 Mid GTX : 154 € chez i-run*, 175 € conseillé. Une chaussure de randonnée à membrane Gore-Tex, comme son nom l'indique.",
+    "Salomon X Ultra 4 Mid GTX : 180 € conseillé chez Tonton Outdoor*, 135 € chez i-run*, où la fiche est marquée arrêtée. Même logique : chaussure de rando à membrane Gore-Tex.",
+    "Danner Mountain Light : cuir pleine fleur, cousue stitchdown, fabriquée à Portland (États-Unis). Prix en euros non lu sur une page, environ 360 à 380 € chez un revendeur, en résumé de moteur. C'est la rivale de la même famille, en cuir.",
+    "Paraboot Avoriaz : cousu norvégien, fabriqué en France, 540 € au 3 décembre. À l'origine inspirée de la chaussure d'approche en montagne."
+   ],
+   "tableau": {
+    "cols": [
+     "Paire",
+     "Prix France"
+    ],
+    "rows": [
+     [
+      "Salomon X Ultra 4 Mid GTX",
+      "135 à 180 €*"
+     ],
+     [
+      "Merrell Moab 3 Mid GTX",
+      "154 €*"
+     ],
+     [
+      "Timberland Euro Hiker",
+      "136 à 170 €*"
+     ],
+     [
+      "Timberland 6-Inch",
+      "230 €"
+     ],
+     [
+      "Danner Mountain Light",
+      "360 à 380 €*"
+     ],
+     [
+      "Paraboot Avoriaz",
+      "540 €"
+     ]
+    ]
+   },
+   "citation": "Même terrain, prix très différents : de 135 à 540 €.",
+   "photo": {
+    "src": "danner.jpg",
+    "cap": "Des chaussures de marche Danner en daim et toile, avec crochets et semelle crantée (modèle exact non vérifié). Photo : ajay_suresh, CC BY 2.0"
+   },
+   "quiz": [
+    {
+     "q": "Laquelle est fabriquée à Portland, aux États-Unis ?",
+     "options": [
+      "Merrell Moab 3",
+      "Danner Mountain Light",
+      "Salomon X Ultra 4"
+     ],
+     "bonne": 1,
+     "ok": "La Danner Mountain Light, d'après la marque.",
+     "ko": "Non : c'est la Danner Mountain Light, cousue stitchdown à Portland."
+    }
+   ]
+  },
+  {
+   "titre": "Pièges",
+   "accroche": "Les noms se ressemblent, l'étanchéité n'est pas la même, et le poids dépend de la pointure.",
+   "chiffre": {
+    "v": "558 g",
+    "t": "le poids cité, sans pointure : à vérifier en pesant sa propre paire."
+   },
+   "paras": [
+    "Les versions : il existe l'Euro Hiker Mid Lace-Up, une Euro Hiker Low, une Euro Sprint Hiker, des versions Gore-Tex ou doublées, et des éditions de collaboration. Les prix et l'étanchéité diffèrent. Vérifie la référence.",
+    "L'étanchéité : le cuir huilé repousse la pluie légère, sans plus. Les versions annoncées « waterproof » sont d'autres modèles.",
+    "Le stock : une fiche de revendeur peut afficher une remise sur une paire en rupture. C'était le cas sur Zalando le 7 décembre : 135,95 €, plus aucune taille.",
+    "La taille : aucun conseil officiel lu pour l'Euro Hiker. La 6-Inch, elle, chausse grand. Essayer, ne pas conclure.",
+    "Seconde main : les prix Vinted ne sont pas relevés, Vinted bloque les robots. Voici deux recherches à ouvrir à la main, non testées."
+   ],
+   "liste": [
+    {
+     "titre": "Vinted, à ouvrir",
+     "texte": "https://www.vinted.fr/catalog?search_text=timberland%20euro%20hiker"
+    },
+    {
+     "titre": "Vinted, variante",
+     "texte": "https://www.vinted.fr/catalog?search_text=timberland%20eurohiker"
+    }
+   ],
+   "tableau": {
+    "cols": [
+     "Piège",
+     "À vérifier"
+    ],
+    "rows": [
+     [
+      "Les versions",
+      "La référence"
+     ],
+     [
+      "L'étanchéité",
+      "Cuir huilé : pluie légère seulement"
+     ],
+     [
+      "Le stock",
+      "Les tailles disponibles"
+     ],
+     [
+      "La taille",
+      "Essayer"
+     ]
+    ]
+   },
+   "citation": "Vérifie la version avant de comparer deux prix.",
+   "photo": {
+    "src": "timberland-jean.jpg",
+    "cap": "Des bottes noires à logo Timberland, portées avec un jean : modèle non identifié, pas une Euro Hiker. Photo : W.carter, CC0"
+   },
+   "quiz": [
+    {
+     "q": "Une fiche affiche l'Euro Hiker à 135,95 € mais plus aucune taille : que conclure ?",
+     "options": [
+      "Le prix est celui d'une paire achetable",
+      "Le prix est affiché mais la paire n'est plus en stock",
+      "La paire est neuve et gratuite"
+     ],
+     "bonne": 1,
+     "ok": "Oui : le prix existe sur la fiche, mais la paire est en rupture.",
+     "ko": "Non : la fiche Zalando du 7 décembre affichait ce prix sans aucune taille en stock."
+    }
+   ]
+  },
+  {
+   "titre": "En main",
+   "accroche": "Cinq détails à regarder sur la paire, ou à vérifier sur une annonce.",
+   "chiffre": {
+    "v": "5",
+    "t": "détails, deux minutes, pour la reconnaître et la comparer à la jaune."
+   },
+   "paras": [
+    "Ces cinq points servent à vérifier une paire en boutique ou sur une annonce. Ils ne sont pas à réciter : ce sont des repères pour regarder."
+   ],
+   "liste": [
+    {
+     "titre": "1. Les crochets",
+     "texte": "Des crochets en D pour lacer, plutôt que des œillets ronds."
+    },
+    {
+     "titre": "2. Le col",
+     "texte": "Un col kaki et un logo vert sur le côté de l'empeigne."
+    },
+    {
+     "titre": "3. Le pare-pierres",
+     "texte": "Une bande noire texturée qui fait le tour de la semelle."
+    },
+    {
+     "titre": "4. Le poids",
+     "texte": "Peser une botte : le cours cite 558 g sans pointure. Noter la pointure avec le chiffre."
+    },
+    {
+     "titre": "5. L'étiquette",
+     "texte": "Pays de fabrication, référence, et mention de l'étanchéité ou non."
+    }
+   ],
+   "citation": "Crochets, col, pare-pierres, poids, étiquette.",
+   "quiz": [
+    {
+     "q": "Quel détail distingue vite l'Euro Hiker de la 6-Inch jaune ?",
+     "options": [
+      "Les crochets en D et le col kaki",
+      "Les lacets jaunes",
+      "Le col rembourré"
+     ],
+     "bonne": 0,
+     "ok": "Oui : la 6-Inch a des œillets et un col rembourré, pas des crochets en D.",
+     "ko": "Non : les lacets jaunes et le col rembourré sont ceux de la 6-Inch. Ici, ce sont les crochets en D et le col kaki."
+    }
+   ]
+  },
+  {
+   "titre": "Prix",
+   "accroche": "Euro Hiker de 136 à 170 €, 6-Inch 230 € : prix TTC lus le 7 décembre 2026.",
+   "chiffre": {
+    "v": "136 €",
+    "t": "Euro Hiker, Zalando*, 7 décembre 2026, remise, en rupture de stock."
+   },
+   "paras": [
+    "Une étoile signale un revendeur. « Indirect » signifie lu dans un moteur de recherche, page non ouverte. Les prix changent avec les soldes et les coloris."
+   ],
+   "tableau": {
+    "cols": [
+     "Paire · lieu",
+     "Prix TTC · 07/12/2026"
+    ],
+    "rows": [
+     [
+      "Euro Hiker Mid · Zalando* (rupture)",
+      "135,95 €"
+     ],
+     [
+      "Euro Hiker Mid · La Redoute* (indirect)",
+      "dès 165,02 €"
+     ],
+     [
+      "Euro Hiker Mid · Asphaltgold*, Snowleader* (indirect)",
+      "169 à 169,90 €"
+     ],
+     [
+      "Timberland 6-Inch · marque (indirect, 03/12)",
+      "230 €"
+     ],
+     [
+      "Merrell Moab 3 Mid GTX · i-run*",
+      "154 €"
+     ],
+     [
+      "Salomon X Ultra 4 Mid GTX · Tonton Outdoor*",
+      "180 €"
+     ],
+     [
+      "Danner Mountain Light · Graduatestore* (indirect)",
+      "360 à 380 €"
+     ],
+     [
+      "Paraboot Avoriaz · Paraboot (03/12)",
+      "540 €"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Timberland France n'a pas pu être lu (accès refusé aux robots) : le prix de marque de l'Euro Hiker n'est pas relevé. Au Japon, 20 900 ¥ en 2023. Prix Vinted : non relevés."
+    }
+   ],
+   "citation": "Prix de marque en France : non relevé. Seconde main : à relever à la main.",
+   "quiz": [
+    {
+     "q": "Pourquoi le prix Timberland France de l'Euro Hiker manque-t-il ?",
+     "options": [
+      "Le site refuse les robots",
+      "La paire n'existe plus",
+      "Elle est gratuite"
+     ],
+     "bonne": 0,
+     "ok": "Oui : timberland.fr renvoie un accès refusé. Les prix viennent de revendeurs, marqués d'une étoile.",
+     "ko": "Non : la paire existe, mais timberland.fr bloque la lecture automatique."
+    }
+   ]
+  }
+ ]
+}
