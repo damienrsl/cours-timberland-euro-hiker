@@ -282,6 +282,13 @@ body.tokn .stat::before{content:"";position:absolute;inset:-28%;z-index:-1;borde
 body.tokn button,body.tokn .qz-q,body.tokn a{transition:transform .45s var(--ressort),opacity .3s var(--ressort-doux),background-color .3s var(--ressort-doux),border-color .3s var(--ressort-doux)}
 body.tokn button:active{transform:scale(.97)}
 body.tokn a{color:#fff;text-decoration-color:rgba(255,255,255,.4)}
+/* Auras déphasées (pas toutes en même temps) */
+body.tokn section:nth-of-type(3n+1) .stat::before{animation-delay:-3s}body.tokn section:nth-of-type(3n+2) .stat::before{animation-delay:-6s}
+/* Anciennes transitions de la charte : même courbe douce partout */
+body.tokn .lis-nav a,body.tokn .grille>*,body.tokn .puce,body.tokn .texte p::before{transition-timing-function:var(--ressort-doux)!important}
+/* Bouton « Fond fixe » : cible de 44 px ; au téléphone il masquait le texte, il est retiré (prefers-reduced-motion arrête déjà le fond) */
+body.tokn .fond-bouton{min-height:44px;padding:0 16px}
+@media (max-width:700px){body.tokn .fond-bouton{display:none}}
 @media (prefers-reduced-motion:reduce){body.tokn .stat::before{animation:none}body.tokn *{transition:none!important}}
 </style>
 </head>
