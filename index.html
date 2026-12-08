@@ -289,8 +289,19 @@ body.tokn .lis-nav a,body.tokn .grille>*,body.tokn .puce,body.tokn .texte p::bef
 /* Bouton « Fond fixe » : cible de 44 px ; au téléphone il masquait le texte, il est retiré (prefers-reduced-motion arrête déjà le fond) */
 body.tokn .fond-bouton{min-height:44px;padding:0 16px}
 @media (max-width:700px){body.tokn .fond-bouton{display:none}}
+/* Ronde 2 : réponse de quiz choisie lisible (texte noir sur gris clair) */
+body.tokn .puce.on{color:#0e0e0e!important}
+/* Longues adresses : coupées proprement au téléphone */
+body.tokn .texte,body.tokn p,body.tokn li,body.tokn .credits{overflow-wrap:anywhere}
+/* Le chiffre clé respire dans son cadre */
+body.tokn .stat{padding:18px 20px 16px;border-radius:18px}
+/* Petits liens : zone de toucher de 44 px sans changer la mise en page */
+body.tokn .credits a,body.tokn footer a,body.tokn .note a{display:inline-block;padding:13px 4px;margin:-13px -4px}
+/* Auras en pause hors écran (économie de batterie) */
+body.tokn.nb-js .stat:not(.nb-ecran)::before{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){body.tokn .stat::before{animation:none}body.tokn *{transition:none!important}}
 </style>
+<script id="noir-blanc-js">document.addEventListener("DOMContentLoaded",function(){if(!("IntersectionObserver" in window))return;document.body.classList.add("nb-js");var io=new IntersectionObserver(function(es){es.forEach(function(x){x.target.classList.toggle("nb-ecran",x.isIntersecting)})});document.querySelectorAll(".stat").forEach(function(el){io.observe(el)})});</script>
 </head>
 <body class="tokn g-recit">
 <div class="orbes" aria-hidden="true"><i></i><i></i><i></i></div>
