@@ -275,7 +275,7 @@ body.tokn .orbes i{background:radial-gradient(closest-side,rgba(255,255,255,.10)
 /* L'élément clé de chaque chapitre (le chiffre) : verre dépoli + aura grise qui respire derrière */
 body.tokn .stat{position:relative;isolation:isolate;background:rgba(255,255,255,.045);-webkit-backdrop-filter:blur(14px) saturate(0);backdrop-filter:blur(14px) saturate(0);border:1px solid rgba(255,255,255,.12)}
 body.tokn .stat::before{content:"";position:absolute;inset:-28%;z-index:-1;border-radius:50%;pointer-events:none;
-  background:radial-gradient(closest-side,rgba(255,255,255,.16),rgba(255,255,255,.05) 60%,transparent 75%);
+  background:radial-gradient(closest-side,rgba(255,255,255,.24),rgba(255,255,255,.07) 60%,transparent 75%);
   animation:nb-aura 9s var(--ressort-doux) infinite alternate;will-change:transform,opacity}
 @keyframes nb-aura{0%{transform:translate3d(-6%,-4%,0) scale(.92);opacity:.65}50%{transform:translate3d(5%,3%,0) scale(1.05);opacity:1}100%{transform:translate3d(-2%,6%,0) scale(.97);opacity:.8}}
 /* Interactions : ressorts, seulement transform/opacity (60/120 i/s) */
@@ -294,7 +294,7 @@ body.tokn .puce.on{color:#0e0e0e!important}
 /* Longues adresses : coupées proprement au téléphone */
 body.tokn .texte,body.tokn p,body.tokn li,body.tokn .credits{overflow-wrap:anywhere}
 /* Le chiffre clé respire dans son cadre */
-body.tokn .stat{padding:18px 20px 16px;border-radius:18px}
+body.tokn .stat{padding:28px 22px 18px;border-radius:18px}
 /* Petits liens : zone de toucher de 44 px sans changer la mise en page */
 body.tokn .credits a,body.tokn footer a,body.tokn .note a{display:inline-block;padding:13px 4px;margin:-13px -4px}
 /* Auras en pause hors écran (économie de batterie) */
