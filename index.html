@@ -300,7 +300,9 @@ body.tokn .credits a,body.tokn footer a,body.tokn .note a{display:inline-block;p
 /* Texte à 15 px minimum (légendes, étiquettes, en-têtes de tableau) */
 body.tokn figcaption,body.tokn .etiquette,body.tokn th{font-size:15px}
 /* Barre de chapitres collante : opaque */
-body.tokn .lis-nav{background:#151515}
+body.tokn .lis-nav{background:#151515}body.tokn .barre-lecture{background:#0e0e0e}body.tokn .lis-nav a{font-size:15px}
+body.tokn .puce.faux{opacity:.55}
+body.tokn .puce,body.tokn .lis-nav a{transition:transform .45s var(--ressort),opacity .3s var(--ressort-doux)!important}
 /* Auras en pause hors écran (économie de batterie) */
 body.tokn.nb-js .stat:not(.nb-ecran)::before{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){body.tokn .stat::before{animation:none}body.tokn *{transition:none!important}}
